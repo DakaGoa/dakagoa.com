@@ -918,3 +918,9 @@ html[data-theme="warm"] .glare {
   margin: 0 7px;
 }
 .showcase-h { margin-top: 46px; }
+
+/* ---------- SURPRISE BUTTON ---------- */
+.surprise { animation: surprise-jump 1.4s ease-in-out infinite, surprise-glow 1.4s ease-in-out infinite; }
+@keyframes surprise-jump { 0%, 60%, 100% { translate: 0 0; } 75% { translate: 0 -6px; } 90% { translate: 0 1px; } }
+@keyframes surprise-glow { 0%, 100% { box-shadow: 0 0 6px #9b6cff; } 50% { box-shadow: 0 0 22px 4px #ff5f9e; } }
+@media (prefers-reduced-motion: reduce) { .surprise { animation: none; box-shadow: 0 0 14px #ff5f9e; } }
