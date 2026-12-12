@@ -1,0 +1,46 @@
+name: Sync GoaSynth release
+
+# GoaSynth is released from its own repository. This pulls the latest release
+# (changelog, checksums) into the site and lands the result on main, which is
+# what GitHub Pages deploys. Runs every few hours, and on demand.
+on:
+  schedule:
+    - cron: '23 */3 * * *'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: 'Release tag to sync (default: the latest)'
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Pull the release into the site
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          if [ -n "${{ inputs.tag }}" ]; then
+            python tools/sync-goasynth.py --tag "${{ inputs.tag }}"
+          else
+            python tools/sync-goasynth.py
+          fi
+      - name: Land it on main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs tools/goasynth
+          if git diff --cached --quiet; then
+            echo "Site already current."
+          else
+            git commit -m "Sync GoaSynth release into the site"
+            git push origin HEAD:main
+          fi
