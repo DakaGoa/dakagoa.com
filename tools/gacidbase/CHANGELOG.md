@@ -25,6 +25,11 @@ generation and checking are deterministic and offline. Commit this changelog,
 `docs/gacidbase/index.html` notes together.
 See the website README for the complete command reference.
 
+## [1.1.2] - 2026-12-12
+
+### Changed
+- The product page is now at dakagoa.com/gacidbase/. The update check, the Change Log button, the release-note links and the About card all point there.
+
 ## [1.1.1] - 2026-10-06
 
 ### Added
