@@ -79,6 +79,8 @@ const std::set<std::string> allowlist =
     "ganalog/index.html",         // the G-Analog page, its window and its preset browser
     "assets/ganalog-ui.png",
     "assets/ganalog-browser.png",
+    "ghum/index.html",            // the G-Hum page and its window
+    "assets/ghum-ui.png",
     "gsidechain/index.html",      // the free mix tools, linked from the landing page's cards
     "gkickhealer/index.html",
     "gmaster/index.html",

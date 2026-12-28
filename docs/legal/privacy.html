@@ -29,7 +29,7 @@
   <a class="legal-back" href="../">&larr; DakaGoaAudio</a>
   <p class="kicker">Legal</p>
   <h1>Privacy Policy</h1>
-  <p class="legal-updated">Version 1.4 · 28 December 2026</p>
+  <p class="legal-updated">Version 1.5 · 28 December 2026</p>
   <p class="legal-lede">
     GoaSynth is built so that there is very little to write here. In its free release the plugin has no
     licence system, no telemetry, no analytics and no accounts: it keeps a few small files on your own
@@ -40,8 +40,8 @@
   <p class="legal-lede">
     Five of the plugins on this site are free — G-Analog, G-Sidechain, G-KickHealer, G-Master and G-Aether — and
     they have no licence system at all: no account, no serial, no machine ID and no network request.
-    Their section below says exactly what they keep. Goa-Gen is free too, but it works with online AI
-    providers, so it has <a href="#goagen">its own section</a>.
+    Their section below says exactly what they keep. Goa-Gen and G-Hum are free too, but they can work with online AI
+    providers, so <a href="#goagen">Goa-Gen</a> and <a href="#ghum">G-Hum</a> have their own sections.
   </p>
 </header>
 
@@ -55,6 +55,7 @@
         <li><a href="#plugin">What the plugin stores</a></li>
         <li><a href="#free">The free plugins</a></li>
         <li><a href="#goagen">Goa-Gen</a></li>
+        <li><a href="#ghum">G-Hum</a></li>
         <li><a href="#site">This website</a></li>
         <li><a href="#support">Support emails</a></li>
         <li><a href="#basis">Legal bases and retention</a></li>
@@ -83,7 +84,9 @@
         no machine ID, no telemetry, no network request. Their settings live in your DAW project, and
         the standalone apps keep one local settings file.<br>
         <b>Goa-Gen:</b> no account with us, no licence and no telemetry. When you press Generate it sends your
-        request to the AI providers you switched on, and never to us.
+        request to the AI providers you switched on, and never to us.<br>
+        <b>G-Hum:</b> no account with us, no licence and no telemetry. Your recording stays on your computer.
+        If you switch on an AI, the notes it found go to that provider, and never to us.
       </div>
 
       <h2 id="plugin">What the plugin stores, and what it sends</h2>
@@ -230,6 +233,30 @@
         API keys are kept in Windows Credential Manager and are never written to a project. Your loop, the
         text you typed and your pattern settings are saved inside your DAW project. Your skin, window size
         and connection choices are small text files in <code>%APPDATA%\Goa-Gen</code>.
+      </p>
+
+      <h2 id="ghum">G-Hum</h2>
+      <p>
+        <a href="../ghum/">G-Hum</a> is a free synthesizer that turns humming into MIDI. It has
+        <b>no account with us, no licence system, no telemetry, no analytics and no update check</b>, and it
+        never contacts us.
+      </p>
+      <ul>
+        <li>
+          <b>Microphone.</b> It listens only after you press Hum, until recording stops. The recording is
+          turned into notes on your computer, is kept in memory only and is never sent or saved to disk.
+        </li>
+        <li>
+          <b>AI, if you switch it on.</b> The detected notes, tempo, key and the direction you typed go to
+          each AI you chose: Anthropic (Claude), OpenAI (Codex) or Google (Gemini). They go through that
+          provider's own command-line tool, which you installed and signed in to. G-Hum does not see or
+          store your sign-in. With AI set to Off, G-Hum makes no network request.
+        </li>
+      </ul>
+      <p>
+        That provider is the recipient of the data: its terms and privacy policy govern it, and its
+        charges or plan limits apply. Your clip, the direction you typed and your settings are saved inside
+        your DAW project. The standalone app keeps them in one local settings file.
       </p>
 
       <h2 id="site">This website</h2>

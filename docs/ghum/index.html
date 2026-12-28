@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="uv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G-Hum — hum to MIDI Goa trance synth VST3 · free | DakaGoaAudio</title>
+<meta name="description" content="G-Hum is a free, open-source VST3 synthesizer and standalone app for Goa trance. Hum a melody and it becomes MIDI, offline or finished by Claude, Codex or Gemini.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://dakagoa.com/ghum/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DakaGoaAudio">
+<meta property="og:url" content="https://dakagoa.com/ghum/">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="G-Hum — hum to MIDI Goa trance synth VST3">
+<meta property="og:description" content="Hum a melody and get MIDI, played by a Goa trance synth. Free, works offline, with optional help from Claude, Codex or Gemini.">
+<meta property="og:image" content="https://dakagoa.com/assets/ghum-ui.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1680">
+<meta property="og:image:height" content="1152">
+<meta property="og:image:alt" content="The G-Hum interface: a round Hum button, the hummed notes in a piano roll, and the synth controls below.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="G-Hum — hum to MIDI Goa trance synth VST3">
+<meta name="twitter:description" content="Hum a melody and get MIDI, played by a Goa trance synth. Free, works offline, with optional help from Claude, Codex or Gemini.">
+<meta name="twitter:image" content="https://dakagoa.com/assets/ghum-ui.png">
+<meta name="twitter:image:alt" content="The G-Hum interface: a round Hum button, the hummed notes in a piano roll, and the synth controls below.">
+<meta name="theme-color" content="#0b0714">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../assets/icon_256.png">
+<link rel="stylesheet" href="../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dakagoa.com/#website",
+      "url": "https://dakagoa.com/",
+      "name": "DakaGoaAudio",
+      "inLanguage": "en",
+      "description": "DakaGoaAudio — instruments for Goa trance: GoaSynth, G-AcidBase, Goa-Gen, G-Analog, G-Hum, G-Sidechain, G-KickHealer, G-Master and G-Aether."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dakagoa.com/ghum/#software",
+      "name": "G-Hum",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Audio plugin (VST3)",
+      "operatingSystem": "Windows",
+      "softwareRequirements": "A VST3 host on 64-bit Windows, or the standalone app",
+      "url": "https://dakagoa.com/ghum/",
+      "image": "https://dakagoa.com/assets/ghum-ui.png",
+      "screenshot": [
+        "https://dakagoa.com/assets/ghum-ui.png"
+      ],
+      "description": "A Goa trance synthesizer that turns humming into MIDI, offline or with optional help from Claude, Codex or Gemini.",
+      "featureList": [
+        "Hum to MIDI with a count-in, on your own computer",
+        "Optional clean-up, lead or bassline by Claude, Codex or Gemini, or several together",
+        "Drag the clip into a DAW or save it as a MIDI file",
+        "Five Goa trance scales with automatic key detection",
+        "Two oscillators with sync, FM and ring mod, unison and a filter with drive",
+        "16-step arpeggiator, two LFOs, distortion, phaser, delay and reverb"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://dakagoa.com/ghum/#download",
+        "price": "0.00",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "description": "Free download of the Windows x64 VST3 and the standalone app."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="swirl" aria-hidden="true">
+  <span class="swirl-layer swirl-a"></span>
+  <span class="swirl-layer swirl-b"></span>
+  <span class="swirl-glow"></span>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../" aria-label="DakaGoaAudio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 512 512" width="26" height="26"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b6cff"/><stop offset=".5" stop-color="#36d6c3"/><stop offset="1" stop-color="#ff5f9e"/></linearGradient></defs><path d="M44 330C128 176 216 176 256 300s140 148 192-162" fill="none" stroke="url(#bm)" stroke-width="58" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>DakaGoa<span>Audio</span></strong>
+        <em>Instruments for Goa trance</em>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="../">All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#ai">AI</a>
+      <a href="#synth">Synth</a>
+      <a href="#download">Download</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn btn-ghost" href="https://github.com/DakaGoa/G-Hum" target="_blank" rel="noopener">Source</a>
+      <a class="btn btn-primary" href="#download">Download</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero hum-overview">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> VST3 + standalone · Windows x64 · <b>free download</b></p>
+        <h1>
+          <span class="grad">G-</span> HUM
+          <small>Hum a melody. Get MIDI.</small>
+        </h1>
+        <p class="lede">
+          Press Hum, wait for four clicks and sing the line in your head. G-Hum turns it into notes on
+          your own computer and plays them on a synth made for Goa trance. If you like, Claude, Codex
+          or Gemini can clean the line up, turn it into a lead or write a bassline under it.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="https://github.com/DakaGoa/G-Hum/releases/download/v1.0.0/G-Hum-v1.0.0-win64.zip">Download v1.0.0 — Windows</a>
+          <a class="btn btn-outline btn-lg" href="https://github.com/DakaGoa/G-Hum" target="_blank" rel="noopener">Source on GitHub</a>
+        </div>
+        <ul class="stat-strip">
+          <li><b>16</b><span>bars per hum</span></li>
+          <li><b>3</b><span>optional AIs</span></li>
+          <li><b>12</b><span>presets</span></li>
+          <li><b>v1.0.0</b><span>current release</span></li>
+        </ul>
+      </div>
+
+      <figure class="hero-shot">
+        <div class="shot-frame">
+          <img src="../assets/ghum-ui.png" width="1680" height="1152" alt="The G-Hum interface: a round Hum button, the hummed notes in a piano roll, and the synth controls below.">
+        </div>
+        <figcaption>A two-bar hum turned into eleven notes. The pink line is the voice.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="features">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Features</p>
+        <h2>From your head to the piano roll</h2>
+        <p class="section-lede">Finding the notes needs no AI, no account and no internet connection.</p>
+      </header>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Hum in time</h3>
+          <p>A four-click count-in gives you the tempo. If your DAW is playing, recording starts at the next bar instead.</p>
+        </article>
+        <article class="card">
+          <h3>Notes in key</h3>
+          <p>G-Hum finds the key and one of five Goa trance scales, or you choose them. It also allows for singing a little flat or sharp.</p>
+        </article>
+        <article class="card">
+          <h3>Take it anywhere</h3>
+          <p>Play the clip on the synth, drag it onto a DAW track or save it as a MIDI file.</p>
+        </article>
+        <article class="card">
+          <h3>Fix a late take</h3>
+          <p>Headphones can make a hum land late. One press moves it by a 1/16, and the next take is corrected too.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ai">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Optional AI</p>
+        <h2>Finished by one AI, or by several together</h2>
+        <p class="section-lede">
+          G-Hum uses the Claude, Codex or Gemini command-line tools you have installed and signed in
+          to, so there is no API key to enter. Choose more than one and each writes a take, then one
+          of them combines the takes.
+        </p>
+      </header>
+      <dl class="kv">
+        <div><dt>As hummed</dt><dd>Keeps your melody and fixes slips in pitch and timing</dd></div>
+        <div><dt>Goa lead</dt><dd>Fills the gaps with a rolling 1/16 line around your melody</dd></div>
+        <div><dt>Bassline</dt><dd>Writes a bassline under it that leaves room for the kick</dd></div>
+        <div><dt>Your words</dt><dd>Add a direction, such as “darker”</dd></div>
+        <div><dt>Privacy</dt><dd>Your recording never leaves your computer. The AI gets the notes, tempo, key and your text</dd></div>
+        <div><dt>Cost</dt><dd>Requests count against your own plan with that AI provider</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section alt" id="synth">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Synth</p>
+        <h2>A full synth underneath</h2>
+        <p class="section-lede">Use it for the hummed clip, or play it like any other instrument.</p>
+      </header>
+      <dl class="kv">
+        <div><dt>Oscillators</dt><dd>Two, with saw, pulse, triangle and sine, hard sync, FM and ring mod, plus sub and noise</dd></div>
+        <div><dt>Unison</dt><dd>Detuned voices with adjustable stereo spread</dd></div>
+        <div><dt>Filter</dt><dd>Low, band and high modes, with drive, envelope and accent</dd></div>
+        <div><dt>Movement</dt><dd>Two tempo-synced LFOs and a 16-step arpeggiator with accents and slides</dd></div>
+        <div><dt>Effects</dt><dd>Distortion, phaser, ping-pong delay and reverb</dd></div>
+        <div><dt>Presets</dt><dd>12 sounds, from acid lines and rolling basses to plucks and pads</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section cta" id="download">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Download</p>
+        <h2>Install G-Hum for Windows</h2>
+        <p class="section-lede">
+          The ZIP holds the VST3 plugin and <code>G-Hum.exe</code>, a standalone app that runs
+          without a DAW. Nothing to activate and no account with us.
+        </p>
+      </header>
+
+      <p class="release-downloads"><span class="dl-label">Download 1.0.0</span><a href="https://github.com/DakaGoa/G-Hum/releases/download/v1.0.0/G-Hum-v1.0.0-win64.zip">ZIP package</a><span class="sep">·</span><a href="https://github.com/DakaGoa/G-Hum/releases/tag/v1.0.0">release notes</a><span class="sep">·</span><a href="https://github.com/DakaGoa/G-Hum">source</a></p>
+
+      <ol class="steps">
+        <li>Download <code>G-Hum-v1.0.0-win64.zip</code> and unzip it.</li>
+        <li>Copy the <code>G-Hum.vst3</code> folder to <code>C:\Program Files\Common Files\VST3</code>. This needs administrator permission.</li>
+        <li>Rescan plugins in your DAW and add G-Hum as an instrument.</li>
+        <li>Put on headphones, press <b>Hum</b> and sing “da-da-da” after the four clicks.</li>
+      </ol>
+
+      <p class="note">
+        The binaries are not code-signed, so Windows SmartScreen may warn the first time. This is the
+        first release. It has not been tested with many voices, microphones or DAWs yet, and the Gemini
+        connection has not been tried with the real tool. G-Hum is free software under the GNU AGPL v3;
+        the source is in the repository.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner is-grouped">
+    <div class="footer-brand">
+      <strong>DakaGoa<span>Audio</span></strong>
+      <p>Hum to MIDI synthesizer · VST3 · Windows x64 · free download</p>
+    </div>
+    <div class="footer-groups">
+      <nav class="footer-group" aria-label="Plugins">
+        <p class="footer-group-title">Plugins</p>
+        <div class="footer-nav">
+          <a href="../">All plugins</a>
+          <a href="../goasynth/">GoaSynth</a>
+          <a href="../gacidbase/">G-AcidBase</a>
+          <a href="../goagen/">Goa-Gen</a>
+          <a href="../ganalog/">G-Analog</a>
+          <a href="../gsidechain/">G-Sidechain</a>
+          <a href="../gkickhealer/">G-KickHealer</a>
+          <a href="../gmaster/">G-Master</a>
+          <a href="../gaether/">G-Aether</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Source">
+        <p class="footer-group-title">Source</p>
+        <div class="footer-nav">
+          <a href="https://github.com/DakaGoa/G-Hum" target="_blank" rel="noopener">Repository</a>
+          <a href="https://github.com/DakaGoa/G-Hum/releases" target="_blank" rel="noopener">Releases</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Legal">
+        <p class="footer-group-title">Legal</p>
+        <div class="footer-nav">
+          <a href="../legal/terms.html">Terms of Sale</a>
+          <a href="../legal/privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+    <p class="footer-legal">
+      VST® is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
+      G-Hum is an independent project and is not affiliated with or endorsed by Steinberg, Anthropic, OpenAI or Google.
+      JUCE is used under the AGPLv3 or a commercial JUCE licence.
+    </p>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>
