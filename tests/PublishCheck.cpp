@@ -76,6 +76,9 @@ const std::set<std::string> allowlist =
     "assets/goagen-porcelain.png",
     "assets/goagen-graphite.png",
     "assets/goagen-emerald.png",
+    "ganalog/index.html",         // the G-Analog page, its window and its preset browser
+    "assets/ganalog-ui.png",
+    "assets/ganalog-browser.png",
     "gsidechain/index.html",      // the free mix tools, linked from the landing page's cards
     "gkickhealer/index.html",
     "gmaster/index.html",

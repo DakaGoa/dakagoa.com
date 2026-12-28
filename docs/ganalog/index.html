@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="uv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G-Analog — Goa trance synthesizer VST3 · free | DakaGoaAudio</title>
+<meta name="description" content="G-Analog is a free, open-source VST3 synthesizer and standalone app for Goa trance: analog-modelled oscillators and filters, a 303-style acid filter, 60 presets in eight categories and a built-in ducker for the kick and bass.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://dakagoa.com/ganalog/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DakaGoaAudio">
+<meta property="og:url" content="https://dakagoa.com/ganalog/">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="G-Analog — Goa trance synthesizer VST3">
+<meta property="og:description" content="A free analog-modelled synthesizer for Goa trance, with a 303-style acid filter, 60 presets and a built-in ducker that makes room for the kick and bass.">
+<meta property="og:image" content="https://dakagoa.com/assets/ganalog-ui.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1290">
+<meta property="og:image:alt" content="The G-Analog interface with a glowing mandala between the filter and the envelopes.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="G-Analog — Goa trance synthesizer VST3">
+<meta name="twitter:description" content="Free analog-modelled VST3 synthesizer for Goa trance, with 60 presets and a built-in ducker for the kick and bass.">
+<meta name="twitter:image" content="https://dakagoa.com/assets/ganalog-ui.png">
+<meta name="twitter:image:alt" content="The G-Analog interface with a glowing mandala between the filter and the envelopes.">
+<meta name="theme-color" content="#0b0714">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../assets/icon_256.png">
+<link rel="stylesheet" href="../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dakagoa.com/#website",
+      "url": "https://dakagoa.com/",
+      "name": "DakaGoaAudio",
+      "inLanguage": "en",
+      "description": "DakaGoaAudio — instruments for Goa trance: GoaSynth, G-AcidBase, Goa-Gen, G-Analog, G-Sidechain, G-KickHealer, G-Master and G-Aether."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dakagoa.com/ganalog/#software",
+      "name": "G-Analog",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Audio plugin (VST3)",
+      "operatingSystem": "Windows",
+      "softwareRequirements": "A VST3 host on 64-bit Windows, or the standalone app",
+      "url": "https://dakagoa.com/ganalog/",
+      "image": "https://dakagoa.com/assets/ganalog-ui.png",
+      "screenshot": [
+        "https://dakagoa.com/assets/ganalog-ui.png",
+        "https://dakagoa.com/assets/ganalog-browser.png"
+      ],
+      "description": "An analog-modelled synthesizer for Goa trance with two oscillators, a transistor ladder and a TB-303 style diode ladder filter, 60 presets and a built-in ducker for the kick and bass.",
+      "featureList": [
+        "60 factory presets in eight categories, matched in loudness",
+        "Transistor ladder and TB-303 style diode ladder filters",
+        "Ducker triggered by tempo, sidechain or MIDI note, on the full sound or only the lows",
+        "Up to seven unison voices, hard sync, FM and ring mod",
+        "Arpeggiator, two tempo-synced LFOs and five modulation slots",
+        "Drive, phaser, chorus, delay and reverb, with 2x to 8x oversampling"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://dakagoa.com/ganalog/#download",
+        "price": "0.00",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "description": "Free download of the Windows x64 VST3 and the standalone app."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="swirl" aria-hidden="true">
+  <span class="swirl-layer swirl-a"></span>
+  <span class="swirl-layer swirl-b"></span>
+  <span class="swirl-glow"></span>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../" aria-label="DakaGoaAudio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 512 512" width="26" height="26"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b6cff"/><stop offset=".5" stop-color="#36d6c3"/><stop offset="1" stop-color="#ff5f9e"/></linearGradient></defs><path d="M44 330C128 176 216 176 256 300s140 148 192-162" fill="none" stroke="url(#bm)" stroke-width="58" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>DakaGoa<span>Audio</span></strong>
+        <em>Instruments for Goa trance</em>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="../">All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#ducker">Ducker</a>
+      <a href="#presets">Presets</a>
+      <a href="#download">Download</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn btn-ghost" href="https://github.com/DakaGoa/G-Analog" target="_blank" rel="noopener">Source</a>
+      <a class="btn btn-primary" href="#download">Download</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero analog-overview">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> VST3 + standalone · Windows x64 · <b>free download</b></p>
+        <h1>
+          <span class="grad">G-</span> ANALOG
+          <small>An analog-modelled synthesizer for Goa trance.</small>
+        </h1>
+        <p class="lede">
+          Acid lines, rolling basses, supersaw leads and slow pads from one window. Two oscillators run
+          into a transistor ladder or a 303-style diode ladder, and a built-in ducker makes room for the
+          kick and the bass, so the synth sits in the mix without another plugin.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="https://github.com/DakaGoa/G-Analog/releases/download/v1.0.0/G-Analog-v1.0.0-win64.zip">Download v1.0.0 — Windows</a>
+          <a class="btn btn-outline btn-lg" href="https://github.com/DakaGoa/G-Analog" target="_blank" rel="noopener">Source on GitHub</a>
+        </div>
+        <ul class="stat-strip">
+          <li><b>60</b><span>factory presets</span></li>
+          <li><b>16</b><span>voices</span></li>
+          <li><b>3</b><span>duck triggers</span></li>
+          <li><b>v1.0.0</b><span>current release</span></li>
+        </ul>
+      </div>
+
+      <figure class="hero-shot">
+        <div class="shot-frame">
+          <img src="../assets/ganalog-ui.png" width="1920" height="1290" alt="The G-Analog interface: two oscillators, mixer and voice controls on top, filter and envelope displays around a glowing mandala, then LFOs, modulation and arpeggiator, with the effects and the ducker below.">
+        </div>
+        <figcaption>The whole synth in one window, with the pad Om Mandala loaded.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="features">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Features</p>
+        <h2>The analog sound, without the harsh edge</h2>
+        <p class="section-lede">
+          Oscillators, filter and drive run at 2x, 4x or 8x the project's sample rate, which keeps
+          digital harshness out of bright leads and hard-driven acid.
+        </p>
+      </header>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Two filter models</h3>
+          <p>A transistor ladder with low, band, high and notch modes, and a TB-303 style diode ladder.
+             Turn the resonance all the way up and both whistle in tune.</p>
+        </article>
+        <article class="card">
+          <h3>Two oscillators</h3>
+          <p>Saw, pulse, triangle and sine with hard sync, FM and ring mod, plus a sub oscillator and
+             noise.</p>
+        </article>
+        <article class="card">
+          <h3>Wide unison</h3>
+          <p>Up to seven detuned copies of every note, spread across the stereo field, with a little
+             analog drift for each voice.</p>
+        </article>
+        <article class="card">
+          <h3>Movement</h3>
+          <p>Two LFOs that can follow the tempo, two envelopes, five modulation slots and an
+             arpeggiator with five patterns over four octaves.</p>
+        </article>
+        <article class="card">
+          <h3>Five effects</h3>
+          <p>Drive with four characters, phaser, chorus, tempo-synced ping-pong delay and a reverb for
+             long, deep tails.</p>
+        </article>
+        <article class="card">
+          <h3>Poly, mono or legato</h3>
+          <p>Sixteen voices for chords and pads, or one voice with glide for acid lines and basses.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="ducker">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Ducker</p>
+        <h2>Room for the kick, built in</h2>
+        <p class="section-lede">
+          The ducker lowers the whole synth, delay and reverb tails included, each time the kick or the
+          bass hits. A display shows the shape of the dip.
+        </p>
+      </header>
+      <dl class="kv">
+        <div><dt>Tempo</dt><dd>For a steady kick. No routing, and the level is already down when the beat lands</dd></div>
+        <div><dt>Sidechain</dt><dd>Follows the kick or bass audio, if your DAW can send audio to an instrument</dd></div>
+        <div><dt>MIDI note</dt><dd>Send your kick pattern to one trigger note. The note itself makes no sound</dd></div>
+        <div><dt>Full or Lows</dt><dd>Duck everything, or only what is below the crossover, so the mids of a bass stay steady</dd></div>
+        <div><dt>Shape</dt><dd>Amount, attack, hold, release and curve</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section alt" id="presets">
+    <div class="wrap">
+      <div class="split">
+        <div class="split-text">
+          <p class="kicker">Presets</p>
+          <h2>Sixty sounds, easy to find</h2>
+          <p class="section-lede">
+            Every factory sound is matched in loudness, so a new one is judged by its tone and not by
+            its volume. Search by name, mood or technique, step through with the arrow keys and star
+            the ones you like.
+          </p>
+          <dl class="kv">
+            <div><dt>Bass and Lead</dt><dd>10 presets each</dd></div>
+            <div><dt>Acid, Arp and Pad</dt><dd>8 presets each</dd></div>
+            <div><dt>Pluck</dt><dd>6 presets</dd></div>
+            <div><dt>Atmosphere and FX</dt><dd>5 presets each</dd></div>
+            <div><dt>Your own</dt><dd>Saved as files in <code>Documents\G Audio\G-Analog\Presets</code></dd></div>
+          </dl>
+        </div>
+        <div class="split-side">
+          <figure class="shot">
+            <div class="shot-frame">
+              <img src="../assets/ganalog-browser.png" width="1920" height="1290" loading="lazy" alt="The G-Analog preset browser: categories on the left, a search field on top and a grid of preset cards, each with a short description and a star.">
+            </div>
+            <figcaption>The preset browser, with a short description for every sound.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section cta" id="download">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Download</p>
+        <h2>Install G-Analog for Windows</h2>
+        <p class="section-lede">
+          The ZIP holds the VST3 plugin and <code>G-Analog.exe</code>, a standalone app that runs
+          without a DAW. Nothing to activate, no account, no phone-home.
+        </p>
+      </header>
+
+      <p class="release-downloads"><span class="dl-label">Download 1.0.0</span><a href="https://github.com/DakaGoa/G-Analog/releases/download/v1.0.0/G-Analog-v1.0.0-win64.zip">ZIP package</a><span class="sep">·</span><a href="https://github.com/DakaGoa/G-Analog/releases/tag/v1.0.0">release notes</a><span class="sep">·</span><a href="https://github.com/DakaGoa/G-Analog">source</a></p>
+
+      <ol class="steps">
+        <li>Download <code>G-Analog-v1.0.0-win64.zip</code> and unzip it.</li>
+        <li>Copy the <code>G-Analog.vst3</code> folder to <code>C:\Program Files\Common Files\VST3</code>. This needs administrator permission.</li>
+        <li>Rescan plugins in your DAW and add G-Analog as an instrument.</li>
+        <li>Press <b>BROWSE</b> and pick a sound. To duck it under the kick, set <b>DUCKER</b> to <b>Tempo</b>.</li>
+      </ol>
+
+      <p class="note">
+        The binaries are not code-signed, so Windows SmartScreen may warn the first time. This is the
+        first release and it has not been tested in every DAW yet. If the CPU load is too high, set
+        the quality menu to 2x. G-Analog is free software under the GNU AGPL v3; the source is in the
+        repository.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner is-grouped">
+    <div class="footer-brand">
+      <strong>DakaGoa<span>Audio</span></strong>
+      <p>Goa trance synthesizer · VST3 · Windows x64 · free download</p>
+    </div>
+    <div class="footer-groups">
+      <nav class="footer-group" aria-label="Plugins">
+        <p class="footer-group-title">Plugins</p>
+        <div class="footer-nav">
+          <a href="../">All plugins</a>
+          <a href="../goasynth/">GoaSynth</a>
+          <a href="../gacidbase/">G-AcidBase</a>
+          <a href="../goagen/">Goa-Gen</a>
+          <a href="../gsidechain/">G-Sidechain</a>
+          <a href="../gkickhealer/">G-KickHealer</a>
+          <a href="../gmaster/">G-Master</a>
+          <a href="../gaether/">G-Aether</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Source">
+        <p class="footer-group-title">Source</p>
+        <div class="footer-nav">
+          <a href="https://github.com/DakaGoa/G-Analog" target="_blank" rel="noopener">Repository</a>
+          <a href="https://github.com/DakaGoa/G-Analog/releases" target="_blank" rel="noopener">Releases</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Legal">
+        <p class="footer-group-title">Legal</p>
+        <div class="footer-nav">
+          <a href="../legal/terms.html">Terms of Sale</a>
+          <a href="../legal/privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+    <p class="footer-legal">
+      VST® is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
+      G-Analog is an independent project and is not affiliated with or endorsed by Steinberg or by Roland, the maker of the TB-303.
+      JUCE is used under the AGPLv3 or a commercial JUCE licence.
+    </p>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>
