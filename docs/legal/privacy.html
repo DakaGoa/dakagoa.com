@@ -29,7 +29,7 @@
   <a class="legal-back" href="../">&larr; DakaGoaAudio</a>
   <p class="kicker">Legal</p>
   <h1>Privacy Policy</h1>
-  <p class="legal-updated">Version 1.2 · 11 December 2026</p>
+  <p class="legal-updated">Version 1.3 · 28 December 2026</p>
   <p class="legal-lede">
     GoaSynth is built so that there is very little to write here. In its free release the plugin has no
     licence system, no telemetry, no analytics and no accounts: it keeps a few small files on your own
@@ -40,7 +40,8 @@
   <p class="legal-lede">
     Four of the plugins on this site are free — G-Sidechain, G-KickHealer, G-Master and G-Aether — and
     they have no licence system at all: no account, no serial, no machine ID and no network request.
-    Their section below says exactly what they keep.
+    Their section below says exactly what they keep. Goa-Gen is free too, but it works with online AI
+    providers, so it has <a href="#goagen">its own section</a>.
   </p>
 </header>
 
@@ -53,6 +54,7 @@
         <li><a href="#short">The short version</a></li>
         <li><a href="#plugin">What the plugin stores</a></li>
         <li><a href="#free">The free plugins</a></li>
+        <li><a href="#goagen">Goa-Gen</a></li>
         <li><a href="#site">This website</a></li>
         <li><a href="#support">Support emails</a></li>
         <li><a href="#basis">Legal bases and retention</a></li>
@@ -79,7 +81,9 @@
         embeds. One local browser preference stores which of the three skins you picked.<br>
         <b>The free plugins</b> (G-Sidechain, G-KickHealer, G-Master, G-Aether): no account, no licence,
         no machine ID, no telemetry, no network request. Their settings live in your DAW project, and
-        the standalone apps keep one local settings file.
+        the standalone apps keep one local settings file.<br>
+        <b>Goa-Gen:</b> no account with us, no licence and no telemetry. When you press Generate it sends your
+        request to the AI providers you switched on, and never to us.
       </div>
 
       <h2 id="plugin">What the plugin stores, and what it sends</h2>
@@ -192,6 +196,38 @@
         is also free but is not one of the four: it asks this site for its update feed once per
         session. That request carries no account, no machine ID and nothing about your music, and we
         do not profile it beyond the access logs described under This website below.
+      </p>
+
+      <h2 id="goagen">Goa-Gen</h2>
+      <p>
+        <a href="../goagen/">Goa-Gen</a> is a free plugin that writes MIDI with online AI providers. It has
+        <b>no account with us, no licence system, no telemetry and no analytics</b>, and it never contacts
+        us. It goes online only in these cases:
+      </p>
+      <ul>
+        <li>
+          <b>Generate</b> sends the text you typed and your pattern settings, such as key, scale, tempo and
+          tracks, to each AI provider you switched on: Google (Gemini), OpenAI (Codex) or Anthropic
+          (Claude). With an API key the plugin contacts the provider directly. Without one, Codex and
+          Claude requests go through the Codex or Claude Code app you are signed in to on your computer.
+          Your audio and your DAW project are not sent.
+        </li>
+        <li>
+          <b>Checking a connection, listing models or pointing at a provider to see your usage</b> asks that
+          provider, or its app, about your own account.
+        </li>
+        <li>
+          <b>Check for updates</b> asks GitHub for the newest version, only when you click it.
+        </li>
+      </ul>
+      <p>
+        That provider is the recipient of the data: its terms and privacy policy govern it, and its
+        charges or plan limits apply. We receive nothing and cannot see your prompts.
+      </p>
+      <p>
+        API keys are kept in Windows Credential Manager and are never written to a project. Your loop, the
+        text you typed and your pattern settings are saved inside your DAW project. Your skin, window size
+        and connection choices are small text files in <code>%APPDATA%\Goa-Gen</code>.
       </p>
 
       <h2 id="site">This website</h2>

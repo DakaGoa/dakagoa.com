@@ -70,6 +70,12 @@ const std::set<std::string> allowlist =
     "assets/gacidbase-circuit.png",
     "assets/gacidbase-tools.png",
     "assets/gacidbase-logo.png",
+    "goagen/index.html",          // the Goa-Gen page and its five skins
+    "assets/goagen-original.png",
+    "assets/goagen-silver-box.png",
+    "assets/goagen-porcelain.png",
+    "assets/goagen-graphite.png",
+    "assets/goagen-emerald.png",
     "gsidechain/index.html",      // the free mix tools, linked from the landing page's cards
     "gkickhealer/index.html",
     "gmaster/index.html",

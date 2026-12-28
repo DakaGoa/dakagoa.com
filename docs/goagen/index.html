@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="uv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Goa-Gen — AI MIDI generator for Goa trance · free | DakaGoaAudio</title>
+<meta name="description" content="Goa-Gen is a free, open-source VST3 and CLAP plugin that writes four-bar Goa trance MIDI loops with Gemini, Codex and Claude. Eleven tracks, a built-in preview synth, drag and drop into your DAW and five skins.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://dakagoa.com/goagen/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DakaGoaAudio">
+<meta property="og:url" content="https://dakagoa.com/goagen/">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="Goa-Gen — AI MIDI generator for Goa trance">
+<meta property="og:description" content="A free VST3 and CLAP plugin that writes four-bar Goa trance loops with Gemini, Codex and Claude, plays them, and lets you drag every sound into your DAW.">
+<meta property="og:image" content="https://dakagoa.com/assets/goagen-original.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1750">
+<meta property="og:image:height" content="1100">
+<meta property="og:image:alt" content="The Goa-Gen interface in its Original skin, with a four-bar loop on six tracks.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Goa-Gen — AI MIDI generator for Goa trance">
+<meta name="twitter:description" content="Free VST3 and CLAP plugin that writes Goa trance MIDI loops with Gemini, Codex and Claude.">
+<meta name="twitter:image" content="https://dakagoa.com/assets/goagen-original.png">
+<meta name="twitter:image:alt" content="The Goa-Gen interface in its Original skin, with a four-bar loop on six tracks.">
+<meta name="theme-color" content="#0b0714">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../assets/icon_256.png">
+<link rel="stylesheet" href="../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dakagoa.com/#website",
+      "url": "https://dakagoa.com/",
+      "name": "DakaGoaAudio",
+      "inLanguage": "en",
+      "description": "DakaGoaAudio — instruments for Goa trance: GoaSynth, G-AcidBase, Goa-Gen, G-Sidechain, G-KickHealer, G-Master and G-Aether."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dakagoa.com/goagen/#software",
+      "name": "Goa-Gen",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Audio plugin (VST3, CLAP)",
+      "operatingSystem": "Windows",
+      "softwareRequirements": "A VST3 or CLAP host on 64-bit Windows, and an account with at least one AI provider",
+      "url": "https://dakagoa.com/goagen/",
+      "image": "https://dakagoa.com/assets/goagen-original.png",
+      "screenshot": [
+        "https://dakagoa.com/assets/goagen-original.png",
+        "https://dakagoa.com/assets/goagen-silver-box.png",
+        "https://dakagoa.com/assets/goagen-porcelain.png",
+        "https://dakagoa.com/assets/goagen-graphite.png",
+        "https://dakagoa.com/assets/goagen-emerald.png"
+      ],
+      "description": "An AI MIDI generator for Goa trance. It writes four-bar loops on up to eleven tracks with Gemini, Codex and Claude, plays them with a built-in synth, and hands the full loop or a single sound to the DAW as MIDI.",
+      "featureList": [
+        "Gemini, Codex and Claude, alone or together",
+        "Eleven tracks: lead, basses, arp, 303, pad, synth, sequence, FX and drone",
+        "Drag the full loop or one sound into the DAW, or export a MIDI file",
+        "Built-in preview synth with host sync",
+        "Ten scales, artist styles, and tempo, complexity, density and variation controls",
+        "Five skins"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://dakagoa.com/goagen/#download",
+        "price": "0.00",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "description": "Free download of the Windows x64 VST3 and CLAP plugin. AI providers may charge for their own service."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="swirl" aria-hidden="true">
+  <span class="swirl-layer swirl-a"></span>
+  <span class="swirl-layer swirl-b"></span>
+  <span class="swirl-glow"></span>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../" aria-label="DakaGoaAudio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 512 512" width="26" height="26"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b6cff"/><stop offset=".5" stop-color="#36d6c3"/><stop offset="1" stop-color="#ff5f9e"/></linearGradient></defs><path d="M44 330C128 176 216 176 256 300s140 148 192-162" fill="none" stroke="url(#bm)" stroke-width="58" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>DakaGoa<span>Audio</span></strong>
+        <em>Instruments for Goa trance</em>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="../">All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#skins">Skins</a>
+      <a href="#ai">AI</a>
+      <a href="#download">Download</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn btn-ghost" href="https://github.com/DakaGoa/G-Goa-Gen" target="_blank" rel="noopener">Source</a>
+      <a class="btn btn-primary" href="#download">Download</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero gen-overview">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> VST3 + CLAP · Windows x64 · <b>free download</b></p>
+        <h1>
+          <span class="grad">GOA</span>-GEN
+          <small>An AI MIDI generator that only speaks Goa trance.</small>
+        </h1>
+        <p class="lede">
+          Describe a loop and Gemini, Codex or Claude writes it: four bars, up to eleven tracks, in
+          your key and scale. Listen with the built-in synth, then drag the whole loop or just one
+          sound into your DAW.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="https://github.com/DakaGoa/G-Goa-Gen/releases/download/v2.4.1/Goa-Gen-2.4.1-Windows.zip">Download v2.4.1 — Windows</a>
+          <a class="btn btn-outline btn-lg" href="https://github.com/DakaGoa/G-Goa-Gen" target="_blank" rel="noopener">Source on GitHub</a>
+        </div>
+        <ul class="stat-strip">
+          <li><b>11</b><span>tracks</span></li>
+          <li><b>3</b><span>AI providers</span></li>
+          <li><b>5</b><span>skins</span></li>
+          <li><b>v2.4.1</b><span>current release</span></li>
+        </ul>
+      </div>
+
+      <figure class="hero-shot">
+        <div class="shot-frame">
+          <img src="../assets/goagen-original.png" width="1750" height="1100" alt="The Goa-Gen interface in its Original skin: pattern setup and track buttons on the left, a four-bar arrangement with a drag handle for every track, and the prompt with the Generate button below.">
+        </div>
+        <figcaption>The default skin, Original, with the starter loop loaded.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section alt" id="features">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Features</p>
+        <h2>From an idea to MIDI in your project</h2>
+        <p class="section-lede">
+          You choose the key, scale, tempo and tracks. The AI fills them with parts that belong
+          together, and you keep plain MIDI that you can play on any instrument.
+        </p>
+      </header>
+
+      <div class="card-grid">
+        <article class="card">
+          <h3>Drag every sound</h3>
+          <p>Each track has its own handle, so you can take just the arp or just the bass. Drag the
+             full loop, or export it as a MIDI file.</p>
+        </article>
+        <article class="card">
+          <h3>Eleven tracks</h3>
+          <p>Lead, Bass, SeqBass, ArpBass, Arp, 303/ACID, Pad, Synth, Sequence, FX and Drone. Switch
+             on the ones you want before you generate.</p>
+        </article>
+        <article class="card">
+          <h3>Providers together</h3>
+          <p>Switch on two or three AI providers and they share the tracks at the same time. If one
+             fails, you keep the parts from the others.</p>
+        </article>
+        <article class="card">
+          <h3>Built-in preview</h3>
+          <p>A synth with a kick plays the loop inside the plugin, on its own or in time with your
+             DAW. Mute, solo and set the level of every track.</p>
+        </article>
+        <article class="card">
+          <h3>Artist styles</h3>
+          <p>Pick a style, or blend two. The plugin sends style notes, never songs or melodies, and
+             asks for a new motif.</p>
+        </article>
+        <article class="card">
+          <h3>Control over the pattern</h3>
+          <p>Ten scales, tempo, octave range, complexity, density and variation, plus a text box for
+             anything else you want to hear.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="skins">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Skins</p>
+        <h2>Five looks, one plugin</h2>
+        <p class="section-lede">
+          Goa-Gen starts in Original, shown at the top of this page. Four more are under
+          <b>Settings</b>, and the plugin remembers your choice for every project.
+        </p>
+      </header>
+      <div class="skins-grid">
+        <figure class="shot">
+          <img src="../assets/goagen-silver-box.png" width="1750" height="1100" loading="lazy" alt="Goa-Gen in the Silver Box skin: a brushed metal drum machine with black knobs, a step grid and a large red Generate button.">
+          <figcaption><b>Silver Box</b> — a drum machine with knobs and a step grid</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/goagen-porcelain.png" width="1750" height="1100" loading="lazy" alt="Goa-Gen in the Porcelain skin: white rounded panels, coloured track switches and orange dials.">
+          <figcaption><b>Porcelain</b> — bright and calm, with a colour for every track</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/goagen-graphite.png" width="1750" height="1100" loading="lazy" alt="Goa-Gen in the Graphite skin: a dark piano roll with velocity bars, the track list on the left and sliders on the right.">
+          <figcaption><b>Graphite</b> — a dark piano roll with velocity below</figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="../assets/goagen-emerald.png" width="1750" height="1100" loading="lazy" alt="Goa-Gen in the Emerald skin: deep green with cream lettering and one card for each track.">
+          <figcaption><b>Emerald</b> — deep green, with a card for every track</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt" id="ai">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">AI providers</p>
+        <h2>Use the AI account you already have</h2>
+        <p class="section-lede">
+          Goa-Gen is free, but the AI is not part of it. You connect at least one provider yourself,
+          and that provider may charge for each request or count it towards your plan.
+        </p>
+      </header>
+      <dl class="kv">
+        <div><dt>Gemini</dt><dd>With your own API key</dd></div>
+        <div><dt>Codex</dt><dd>With an OpenAI API key, or through the Codex app signed in on your computer</dd></div>
+        <div><dt>Claude</dt><dd>With an Anthropic API key, or through the Claude Code app signed in on your computer</dd></div>
+        <div><dt>Your keys</dt><dd>Kept in Windows Credential Manager, never in a project</dd></div>
+        <div><dt>Usage</dt><dd>Point at a provider to see what the last loop used. The Codex and Claude Code apps also report how much is left</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="section cta" id="download">
+    <div class="wrap">
+      <header class="section-head">
+        <p class="kicker">Download</p>
+        <h2>Install Goa-Gen for Windows</h2>
+        <p class="section-lede">
+          The ZIP holds the VST3 and the CLAP version. You need only the one your DAW uses.
+        </p>
+      </header>
+
+      <p class="release-downloads"><span class="dl-label">Download 2.4.1</span><a href="https://github.com/DakaGoa/G-Goa-Gen/releases/download/v2.4.1/Goa-Gen-2.4.1-Windows.zip">ZIP package</a><span class="sep">·</span><a href="https://github.com/DakaGoa/G-Goa-Gen/releases/tag/v2.4.1">release notes</a><span class="sep">·</span><a href="https://github.com/DakaGoa/G-Goa-Gen">source</a></p>
+
+      <ol class="steps">
+        <li>Download <code>Goa-Gen-2.4.1-Windows.zip</code> and unzip it.</li>
+        <li>Close your DAW and copy <code>Goa-Gen AI MIDI.vst3</code> to <code>C:\Program Files\Common Files\VST3</code>, or the <code>.clap</code> file to <code>C:\Program Files\Common Files\CLAP</code>. This needs administrator permission.</li>
+        <li>Rescan plugins in your DAW and add Goa-Gen as an instrument.</li>
+        <li>Open <b>API settings</b>, connect a provider, then press <b>Generate</b>.</li>
+      </ol>
+
+      <p class="note">
+        The files are not code-signed, so Windows SmartScreen may warn the first time. Goa-Gen is free
+        software under the GNU GPL v3 or later; the source is in the repository. The plugin does not
+        compare loops with released music, so listen before you publish.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner is-grouped">
+    <div class="footer-brand">
+      <strong>DakaGoa<span>Audio</span></strong>
+      <p>AI MIDI generator · VST3 and CLAP · Windows x64 · free download</p>
+    </div>
+    <div class="footer-groups">
+      <nav class="footer-group" aria-label="Plugins">
+        <p class="footer-group-title">Plugins</p>
+        <div class="footer-nav">
+          <a href="../">All plugins</a>
+          <a href="../goasynth/">GoaSynth</a>
+          <a href="../gacidbase/">G-AcidBase</a>
+          <a href="../gsidechain/">G-Sidechain</a>
+          <a href="../gkickhealer/">G-KickHealer</a>
+          <a href="../gmaster/">G-Master</a>
+          <a href="../gaether/">G-Aether</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Source">
+        <p class="footer-group-title">Source</p>
+        <div class="footer-nav">
+          <a href="https://github.com/DakaGoa/G-Goa-Gen" target="_blank" rel="noopener">Repository</a>
+          <a href="https://github.com/DakaGoa/G-Goa-Gen/releases" target="_blank" rel="noopener">Releases</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Legal">
+        <p class="footer-group-title">Legal</p>
+        <div class="footer-nav">
+          <a href="../legal/terms.html">Terms of Sale</a>
+          <a href="../legal/privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+    <p class="footer-legal">
+      VST® is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
+      Goa-Gen is an independent project and is not affiliated with or endorsed by Steinberg, Google,
+      OpenAI, Anthropic or any artist named in it.
+    </p>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

@@ -9,6 +9,7 @@ The plugins live in their own repositories. This one holds only the site:
 |---|---|
 | GoaSynth | https://github.com/DakaGoa/GoaSynth |
 | G-AcidBase | https://github.com/DakaGoa/G-AcidBase |
+| Goa-Gen | https://github.com/DakaGoa/G-Goa-Gen |
 | G-Sidechain, G-KickHealer, G-Master, G-Aether | https://github.com/DakaGoa/ (one repository each) |
 
 ## How the site follows the plugins
