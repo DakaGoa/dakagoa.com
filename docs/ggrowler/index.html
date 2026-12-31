@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="uv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>G-Growler — Psytrance bass synthesizer VST3 · free | DakaGoaAudio</title>
+<meta name="description" content="A free, open-source bass synth for Psytrance and Goa trance. Shape rolling basslines with 100 presets, a step sequencer and kick ducking.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<link rel="canonical" href="https://dakagoa.com/ggrowler/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="DakaGoaAudio">
+<meta property="og:url" content="https://dakagoa.com/ggrowler/">
+<meta property="og:locale" content="en">
+<meta property="og:title" content="G-Growler — Psytrance bass synthesizer VST3">
+<meta property="og:description" content="A free, open-source bass synth for Psytrance and Goa trance. Shape rolling basslines with 100 presets, a step sequencer and kick ducking.">
+<meta property="og:image" content="https://dakagoa.com/assets/ggrowler-ui.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1120">
+<meta property="og:image:height" content="696">
+<meta property="og:image:alt" content="G-Growler bass scope and kick ducking curve.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="G-Growler — Psytrance bass synthesizer VST3">
+<meta name="twitter:description" content="A free, open-source bass synth for Psytrance and Goa trance. Shape rolling basslines with 100 presets, a step sequencer and kick ducking.">
+<meta name="twitter:image" content="https://dakagoa.com/assets/ggrowler-ui.png">
+<meta name="twitter:image:alt" content="G-Growler bass scope and kick ducking curve.">
+<meta name="theme-color" content="#0b0714">
+<link rel="icon" href="../favicon.ico">
+<link rel="apple-touch-icon" href="../assets/icon_256.png">
+<link rel="stylesheet" href="../styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://dakagoa.com/#website",
+      "url": "https://dakagoa.com/",
+      "name": "DakaGoaAudio",
+      "inLanguage": "en",
+      "description": "DakaGoaAudio instruments and effects for Goa trance."
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://dakagoa.com/ggrowler/#software",
+      "name": "G-Growler",
+      "applicationCategory": "MultimediaApplication",
+      "applicationSubCategory": "Audio plugin (VST3)",
+      "operatingSystem": "Windows",
+      "softwareRequirements": "64-bit Windows VST3 host",
+      "url": "https://dakagoa.com/ggrowler/",
+      "image": "https://dakagoa.com/assets/ggrowler-ui.png",
+      "screenshot": [
+        "https://dakagoa.com/assets/ggrowler-ui.png",
+        "https://dakagoa.com/assets/ggrowler-advanced.png",
+        "https://dakagoa.com/assets/ggrowler-sequencer.png",
+        "https://dakagoa.com/assets/ggrowler-match.png"
+      ],
+      "description": "A free, open-source bass synth for Psytrance and Goa trance. Shape rolling basslines with 100 presets, a step sequencer and kick ducking.",
+      "featureList": [
+        "100 bass presets",
+        "16 or 32 step sequencer",
+        "Kick ducking and phase analysis",
+        "MIDI pattern export"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "url": "https://dakagoa.com/ggrowler/#download",
+        "price": "0.00",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "description": "Free Windows x64 VST3 download."
+      },
+      "softwareVersion": "1.1.1"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="swirl" aria-hidden="true">
+  <span class="swirl-layer swirl-a"></span>
+  <span class="swirl-layer swirl-b"></span>
+  <span class="swirl-glow"></span>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="../" aria-label="DakaGoaAudio home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 512 512" width="26" height="26"><defs><linearGradient id="bm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#9b6cff"/><stop offset=".5" stop-color="#36d6c3"/><stop offset="1" stop-color="#ff5f9e"/></linearGradient></defs><path d="M44 330C128 176 216 176 256 300s140 148 192-162" fill="none" stroke="url(#bm)" stroke-width="58" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand-text">
+        <strong>DakaGoa<span>Audio</span></strong>
+        <em>Instruments for Goa trance</em>
+      </span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Sections">
+      <a href="../">All plugins</a>
+      <a href="#features">Features</a>
+      <a href="#match">Kick Match</a>
+      <a href="#listen">Listen</a>
+      <a href="#download">Download</a>
+    </nav>
+    <div class="topbar-actions">
+      <a class="btn btn-ghost" href="https://github.com/DakaGoa/G-Growler" target="_blank" rel="noopener">Source</a>
+      <a class="btn btn-primary" href="#download">Download</a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top" class="growler">
+  <section class="hero growler" id="ggrowler" aria-labelledby="ggrowler-title">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="dot"></span> Windows x64 · VST3 · Free</p>
+        <h1 id="ggrowler-title"><span class="grad">G-</span>GROWLER<small>Rolling bass for Psytrance and Goa trance.</small></h1>
+        <p class="lede">Start with a three-note roll, slide into the next octave and leave the downbeat for your kick. See both signals on one scope and drag the finished pattern into your DAW as MIDI.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary btn-lg" href="https://github.com/DakaGoa/G-Growler/releases/download/v1.1.1/G-Growler-1.1.1-Win64.zip">Download v1.1.1</a>
+          <a class="btn btn-outline btn-lg" href="#listen">Hear the presets</a>
+        </div>
+        <ul class="stat-strip">
+          <li><b>100</b><span>presets</span></li>
+          <li><b>12</b><span>categories</span></li>
+          <li><b>32</b><span>steps</span></li>
+          <li><b>16×</b><span>max oversampling</span></li>
+        </ul>
+      </div>
+      <figure class="hero-shot">
+        <a class="shot-frame product-image-link" href="../assets/ggrowler-ui.png">
+          <img src="../assets/ggrowler-ui.png" width="1120" height="696" fetchpriority="high" alt="Explore G-Growler with Quantum Roll loaded and the kick ducking curve set to 82%.">
+        </a>
+        <figcaption>Quantum Roll · F1 at 43.65 Hz · 103 ms recovery</figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="section alt" id="listen">
+    <div class="wrap section-head">
+      <p class="kicker">Preset bank</p>
+      <h2>100 bass sounds in 100 seconds</h2>
+      <p class="section-lede">Each preset plays the same F1 and F2 phrase for one second. Start at 0:00 for Rolling Psy, 0:40 for Goa Classics, 0:50 for Acid Lines or 1:30 for Dub &amp; Sub.</p>
+      <audio controls preload="none" aria-label="All 100 G-Growler factory presets" src="../assets/ggrowler-presets.wav"></audio>
+      <p><a href="../assets/ggrowler-presets.wav" download>Download the 24-bit WAV</a></p>
+    </div>
+  </section>
+
+  <section class="hero " id="features">
+    <div class="wrap hero-grid">
+      <div><p class="kicker">01 · Features</p><h2>Shape the attack and the low end</h2><p class="lede">Blend two oscillators with a clean sine sub. Draw a pitch sweep, set the level of each harmonic and choose from four filters and five saturation modes. Clean Low lets you drive the upper frequencies separately.</p></div>
+      <figure class="hero-shot"><a class="shot-frame product-image-link" href="../assets/ggrowler-advanced.png"><img src="../assets/ggrowler-advanced.png" width="1120" height="696" loading="lazy" alt="Advanced oscillator, harmonic and envelope controls"></a></figure>
+    </div>
+  </section>
+
+  <section class="hero alt" id="sequencer">
+    <div class="wrap hero-grid">
+      <div><p class="kicker">02 · Sequencer</p><h2>Build a rolling bassline</h2><p class="lede">Choose Rolling KBBB and start the host clock. The first sixteenth stays clear for the kick. Adjust velocity, accents and slides across 16 or 32 steps, then drag the pattern into your DAW.</p></div>
+      <figure class="hero-shot"><a class="shot-frame product-image-link" href="../assets/ggrowler-sequencer.png"><img src="../assets/ggrowler-sequencer.png" width="1120" height="696" loading="lazy" alt="Sequencer with three bass steps after each kick"></a></figure>
+    </div>
+  </section>
+
+  <section class="hero " id="match">
+    <div class="wrap hero-grid">
+      <div><p class="kicker">03 · Match</p><h2>Make room for the kick</h2><p class="lede">Sync ducks on quarter notes. External follows a kick routed to the sidechain input. Compare the waveforms and spectrum, freeze a hit, then try a phase adjustment on the next note.</p></div>
+      <figure class="hero-shot"><a class="shot-frame product-image-link" href="../assets/ggrowler-match.png"><img src="../assets/ggrowler-match.png" width="1120" height="696" loading="lazy" alt="Kick Match showing the kick and bass waveforms, spectrum and duck curve"></a></figure>
+    </div>
+  </section>
+
+  <section class="section cta" id="download">
+    <div class="wrap">
+      <header class="section-head"><p class="kicker">Free · AGPLv3</p><h2>Get G-Growler for Windows</h2>
+        <p class="section-lede">Version 1.1.1 · 64-bit VST3 instrument · 14 MB ZIP</p>
+        <div class="cta-row"><a class="btn btn-primary btn-lg" href="https://github.com/DakaGoa/G-Growler/releases/download/v1.1.1/G-Growler-1.1.1-Win64.zip">Download for Windows</a>
+        <a class="btn btn-outline btn-lg" href="https://github.com/DakaGoa/G-Growler">Source on GitHub</a></div>
+      </header>
+      <ol class="steps">
+        <li>Close your DAW and unzip the download.</li>
+        <li>Copy the entire <code>G-Growler.vst3</code> folder into <code>C:\Program Files\Common Files\VST3</code>.</li>
+        <li>Rescan instruments and press Audition to hear the first preset.</li>
+      </ol>
+      <p class="note">Keep a backup of older projects before saving in 1.1.1. Earlier builds cannot read the new state format. <a href="https://github.com/DakaGoa/G-Growler/releases/tag/v1.1.1">Release notes</a></p>
+    </div>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner is-grouped">
+    <div class="footer-brand">
+      <strong>DakaGoa<span>Audio</span></strong>
+      <p>Goa trance synthesizer · VST3 · Windows x64 · free download</p>
+    </div>
+    <div class="footer-groups">
+      <nav class="footer-group" aria-label="Plugins">
+        <p class="footer-group-title">Plugins</p>
+        <div class="footer-nav">
+          <a href="../">All plugins</a>
+          <a href="../goasynth/">GoaSynth</a>
+          <a href="../gacidbase/">G-AcidBase</a>
+          <a href="../goagen/">Goa-Gen</a>
+          <a href="../ganalog/">G-Analog</a>
+          <a href="../ghum/">G-Hum</a>
+          <a href="../gsidechain/">G-Sidechain</a>
+          <a href="../gkickhealer/">G-KickHealer</a>
+          <a href="../gmaster/">G-Master</a>
+          <a href="../gaether/">G-Aether</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Source">
+        <p class="footer-group-title">Source</p>
+        <div class="footer-nav">
+          <a href="https://github.com/DakaGoa/G-Growler" target="_blank" rel="noopener">Repository</a>
+          <a href="https://github.com/DakaGoa/G-Growler/releases" target="_blank" rel="noopener">Releases</a>
+        </div>
+      </nav>
+      <nav class="footer-group" aria-label="Legal">
+        <p class="footer-group-title">Legal</p>
+        <div class="footer-nav">
+          <a href="../legal/terms.html">Terms of Sale</a>
+          <a href="../legal/privacy.html">Privacy Policy</a>
+        </div>
+      </nav>
+    </div>
+    <p class="footer-legal">
+      VST® is a trademark of Steinberg Media Technologies GmbH, registered in Europe and other countries.
+      G-Growler is an independent project and is not affiliated with or endorsed by Steinberg.
+      JUCE is used under the AGPLv3 or a commercial JUCE licence.
+    </p>
+  </div>
+</footer>
+
+<script src="../app.js"></script>
+</body>
+</html>

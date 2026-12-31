@@ -5,6 +5,25 @@
 (function () {
   'use strict';
 
+  var menu = document.getElementById('burger');
+  var nav = document.getElementById('nav');
+  if (menu && nav) {
+    function showMenu (open) {
+      nav.classList.toggle('is-open', open);
+      menu.setAttribute('aria-expanded', String(open));
+    }
+    menu.addEventListener('click', function () {
+      showMenu(!nav.classList.contains('is-open'));
+    });
+    nav.addEventListener('click', function () { showMenu(false); });
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && nav.classList.contains('is-open')) {
+        showMenu(false);
+        menu.focus();
+      }
+    });
+  }
+
   var SKINS = ['uv-goa', 'steel', 'warm'];
   var skinCards = document.querySelectorAll('.skin-card');
 

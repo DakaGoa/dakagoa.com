@@ -76,6 +76,12 @@ const std::set<std::string> allowlist =
     "assets/goagen-porcelain.png",
     "assets/goagen-graphite.png",
     "assets/goagen-emerald.png",
+    "ggrowler/index.html",
+    "assets/ggrowler-ui.png",
+    "assets/ggrowler-advanced.png",
+    "assets/ggrowler-sequencer.png",
+    "assets/ggrowler-match.png",
+    "assets/ggrowler-presets.wav",
     "ganalog/index.html",         // the G-Analog page, its window and its preset browser
     "assets/ganalog-ui.png",
     "assets/ganalog-browser.png",
